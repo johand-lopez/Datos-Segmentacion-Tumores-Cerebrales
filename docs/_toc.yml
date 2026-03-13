@@ -1,5 +1,6 @@
 format: jb-book
 root: intro
 chapters:
-- file: Introduccion
+- file: introduccion
+- file: rev_literatura
 - file: referencias_bibliograficas
